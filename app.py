@@ -759,7 +759,7 @@ if "step4_complete" not in st.session_state:
 # Sidebar Security & Credentials
 with st.sidebar:
     st.header("🔐 Security & Credentials")
-    evaluator_id = st.text_input("Evaluator / User ID", value="alatifbhai@apexsystems")
+    evaluator_id = st.text_input("Evaluator / User ID", value="rharijana@apexsystems")
 
     groq_api_key = ""
     try:
