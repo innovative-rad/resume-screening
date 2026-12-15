@@ -98,7 +98,7 @@ with st.sidebar:
     st.header("🔐 Security & Credentials")
     evaluator_id = st.text_input("Evaluator / User ID", value="rharijana@apexsystems")
 
-    groq_api_key = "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"
+    groq_api_key = ""
     try:
         if "GROQ_API_KEY" in st.secrets and st.secrets["GROQ_API_KEY"]:
             groq_api_key = st.secrets["GROQ_API_KEY"]
